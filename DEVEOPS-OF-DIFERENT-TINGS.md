@@ -1,0 +1,1 @@
+Welcome to the APLICATION-FOR-MOTORCYCLE-PARTS-SHOP wiki!
